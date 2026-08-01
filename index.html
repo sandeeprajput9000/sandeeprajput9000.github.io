@@ -1,1 +1,78 @@
-Codex
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep Rajput</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#4F46E5,#06B6D4);
+        }
+
+        .card{
+            background:rgba(255,255,255,0.12);
+            backdrop-filter:blur(15px);
+            padding:60px 80px;
+            border-radius:25px;
+            text-align:center;
+            color:white;
+            box-shadow:0 20px 40px rgba(0,0,0,.25);
+            border:1px solid rgba(255,255,255,.2);
+        }
+
+        h1{
+            font-size:3.5rem;
+            margin-bottom:10px;
+            letter-spacing:2px;
+        }
+
+        p{
+            font-size:1.1rem;
+            opacity:.9;
+        }
+
+        .line{
+            width:90px;
+            height:4px;
+            background:white;
+            margin:20px auto;
+            border-radius:10px;
+        }
+
+        @media(max-width:600px){
+            .card{
+                width:90%;
+                padding:40px 25px;
+            }
+
+            h1{
+                font-size:2.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Sandeep Rajput</h1>
+        <div class="line"></div>
+        <p>Welcome to my GitHub Pages</p>
+    </div>
+
+</body>
+</html>
